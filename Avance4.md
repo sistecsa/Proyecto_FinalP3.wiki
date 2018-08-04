@@ -1,27 +1,3 @@
-Welcome to the Proyecto_FinalP3 wiki!
-
-Avance 4
-
-
-Facultad de Tecnologías de Informática y Comunicaciones
-
-Esc. Ingeniería de Sistemas Informáticos.
-
-Avance 4,  Proyecto de final
-
-
-Profesor: Lic. Jorge Isaac Vásquez Valenciano.
-
-Estudiantes: 
-
-Anthony Maroto Morera 
-Bryan Guzmán Sánchez
-Carlos González Segura
-Guido Méndez Vargas
-Jefferson Chaves Brenes
-Warner Rodríguez López
-
-
 Insert
 
 
