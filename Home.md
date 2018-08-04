@@ -19,4 +19,4 @@ Jefferson Chaves Brenes
 Warner Rodríguez López
 
 
-[Teoria](https://github.com/sistecsa/Proyecto_FinalP3/wiki/Avance4)
+[Teoria](https://github.com/sistecsa/Proyecto_FinalP3/wiki/Teoria)
