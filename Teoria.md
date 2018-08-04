@@ -1,14 +1,11 @@
 Insert
 
-
-
-
 Sintaxis :
 
 
-mysqli_query($link, "INSERT INTO nombreTabla VALUES (datoCol1, datoCol2, … datoColN)");
+**mysqli_query($link, "INSERT INTO nombreTabla VALUES (datoCol1, datoCol2, … datoColN)");**
 
-Detalle> 
+**Detalle> **
 
 mysqli_query (Consultas, en este caso es una inserción de datos),
 $link  (Identificador de conexión que hayamos obtenido con mysqli_connect), 
@@ -17,13 +14,13 @@ datoCol1, datoCol2, …, datoColN (datos que vamos a insertar en la tabla),
 Se deben insertar los datos en el mismo orden en que se encuentran las columnas en la tabla. 
 
 
-SENTENCIA DELETE Y CLÁUSULA WHERE
+**SENTENCIA DELETE Y CLÁUSULA WHERE**
 
-Sintaxis :
+**Sintaxis :**
 
-mysqli_query($link, " DELETE FROM nombreTabla WHERE columna (>, <, =, etc.) valorEspecificado ");
+**mysqli_query($link, " DELETE FROM nombreTabla WHERE columna (>, <, =, etc.) valorEspecificado ");**
 
-Detalle> 
+**Detalle> **
 
 La cláusula WHERE nos sirve para indicar una condición. 
 Por ejemplo DELETE FROM agenda WHERE altura > 1.90 significa “borrar todas las filas de la tabla agenda en las que en la 
@@ -44,3 +41,5 @@ Igual que podemos hacer una consulta para obtener todas las filas de una tabla, 
 registros de una tabla en concreto y, para ello, sólo basta con omitir las condiciones, es decir, hacer una consulta 
 escribiendo lo siguiente: DELETE FROM nombreTabla
 
+
+[Ver videos](https://github.com/sistecsa/Proyecto_FinalP3/wiki/Videos)
