@@ -17,6 +17,6 @@ Carlos González Segura
 Guido Méndez Vargas 
 Jefferson Chaves Brenes 
 Warner Rodríguez López
+"Avance":https://github.com/sistecsa/Proyecto_FinalP3/wiki/Teoria
 
 
-[Teoria](https://github.com/sistecsa/Proyecto_FinalP3/wiki/Teoria)
